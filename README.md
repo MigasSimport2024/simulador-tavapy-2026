@@ -1,6 +1,6 @@
-# 🗳️ Simulador Electoral Tavapy 2026
+# 🗳️ PLRA Tavapy 2026
 
-Simulador de votación para las **Elecciones Municipales 2026** del distrito de **Tavapy**, Alto Paraná — Paraguay.
+Herramientas electorales para las **Elecciones Municipales 2026** del distrito de **Tavapy**, Alto Paraná — Paraguay.
 
 Desarrollado para el **PLRA (Partido Liberal Radical Auténtico)** — Lista 3.
 
@@ -8,17 +8,27 @@ Desarrollado para el **PLRA (Partido Liberal Radical Auténtico)** — Lista 3.
 
 ## 🚀 Acceso directo
 
-👉 **[Abrir Simulador](https://migassimport2024.github.io/simulador-tavapy-2026/Simulador_TAVAPY_v8.html)**
+| Herramienta | Link |
+|---|---|
+| 🗳️ Simulador de Votación | [Abrir Simulador](https://migassimport2024.github.io/simulador-tavapy-2026/Simulador_TAVAPY_v8.html) |
+| 🔍 Consulta Padrón Electoral | [Consultar Padrón](https://migassimport2024.github.io/simulador-tavapy-2026/PLRA_TAVAPY_2026.html) |
 
 ---
 
-## 📋 Características
+## 📋 Herramientas disponibles
 
+### 🗳️ Simulador de Votación
 - Replica la interfaz oficial de la TSJE
-- Cargos disponibles: Intendente, Junta Municipal, Presidente PLRA, Directorio, JLRA y más
+- Cargos: Intendente, Junta Municipal, Presidente PLRA, Directorio, JLRA y más
 - Envío de resultados vía **WhatsApp**
 - Funciona **offline** una vez cargado en el navegador
 - Compatible con celular y PC
+
+### 🔍 Consulta Padrón Electoral
+- Buscá tu nombre o cédula en el padrón de Tavapy
+- Información de mesa y local de votación
+- Compartí por **WhatsApp**
+- Funciona **offline** una vez cargado
 
 ---
 
